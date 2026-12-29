@@ -1,16 +1,16 @@
-## Hi there 👋
+ADITY INFRA WEBSITE — STARTER PACKAGE
 
-<!--
-**Adityainfra/AdityaInfra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Files:
+- index.html: website content and page structure
+- styles.css: responsive styling
+- script.js: mobile menu and enquiry form behavior
 
-Here are some ideas to get you started:
+Preview:
+Open index.html in a modern browser. Internet is needed for Google Fonts and the remote illustrative images.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+IMPORTANT BEFORE PUBLISHING:
+1. Replace info@adityinfra.com and +91 XXXXX XXXXX with verified business contact details.
+2. Confirm company address, legal name, services, export destinations and claims.
+3. The enquiry form currently opens the visitor's email app (mailto). For automatic lead collection, connect a backend or form service.
+4. Equipment photos are illustrative stock images, not Adity Infra inventory. Replace them with authorized real machine photos.
+5. Add privacy policy, terms, and any required business/export disclosures.
